@@ -1,3 +1,5 @@
+To purge the backend database the following steps must be followed:
+
 1. Log in as postgres user: ```sudo su - postgres```.
 2. Open PostgreSQL console: ```psql```.
 3. Delete the old database: ```DROP DATABASE IF EXISTS soundgo;```.
