@@ -1,4 +1,4 @@
-## Welcome to the SoundGo backend wiki!
+### Welcome to the SoundGo backend wiki!
 
 This wiki contains information about the backend of SoundGo.
 
