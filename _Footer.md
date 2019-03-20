@@ -1,0 +1,1 @@
+Copyright © 2019 SoundGo. Listen what's next.
