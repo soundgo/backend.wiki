@@ -1,4 +1,4 @@
-### Welcome to the SoundGo API! [![Build Status](https://travis-ci.org/soundgo/backend.svg?branch=master)](https://travis-ci.org/soundgo/backend) [![Coverage Status](https://coveralls.io/repos/github/soundgo/frontend/badge.svg?branch=master)](https://coveralls.io/github/soundgo/frontend?branch=master)
+### Welcome to the SoundGo API! [![Build Status](https://travis-ci.org/soundgo/backend.svg?branch=master)](https://travis-ci.org/soundgo/backend) [![Coverage Status](https://coveralls.io/repos/github/soundgo/backend/badge.svg?branch=master)](https://coveralls.io/github/soundgo/backend?branch=master)
 
 This wiki contains information about the backend of SoundGo.
 
