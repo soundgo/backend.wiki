@@ -1,6 +1,6 @@
-Build and coverage status of the master and dev branches:
+Build status and coverage percentage of the master and dev branches:
 
-|               | Build status                                                                                                      | Coverage status                                                                                                                                            |
+|               | Build status                                                                                                      | Coverage percentage                                                                                                                                             |
 |---------------|-------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Master branch | [![Build Status](https://travis-ci.org/soundgo/backend.svg?branch=master)](https://travis-ci.org/soundgo/backend) | [![Coverage Status](https://coveralls.io/repos/github/soundgo/backend/badge.svg?branch=master)](https://coveralls.io/github/soundgo/backend?branch=master) |
 | Dev branch    | [![Build Status](https://travis-ci.org/soundgo/backend.svg?branch=dev)](https://travis-ci.org/soundgo/backend)    | [![Coverage Status](https://coveralls.io/repos/github/soundgo/backend/badge.svg?branch=dev)](https://coveralls.io/github/soundgo/backend?branch=dev)       |
